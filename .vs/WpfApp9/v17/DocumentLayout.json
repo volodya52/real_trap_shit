@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|c:\\users\\pluhi\\onedrive\\desktop\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\wpfapp9\\wpfapp9\\views\\addeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|solutionrelative:wpfapp9\\views\\addeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|c:\\users\\pluhi\\onedrive\\desktop\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\wpfapp9\\wpfapp9\\views\\tovarswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|solutionrelative:wpfapp9\\views\\tovarswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|c:\\users\\pluhi\\onedrive\\desktop\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\wpfapp9\\wpfapp9\\views\\addeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|solutionrelative:wpfapp9\\views\\addeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|c:\\users\\pluhi\\onedrive\\desktop\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\wpfapp9\\wpfapp9\\views\\tovarswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|solutionrelative:wpfapp9\\views\\tovarswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|c:\\users\\pluhi\\onedrive\\desktop\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\wpfapp9\\wpfapp9\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|solutionrelative:wpfapp9\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|c:\\users\\pluhi\\onedrive\\desktop\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\wpfapp9\\wpfapp9\\converters\\tovarbackgroundconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|solutionrelative:wpfapp9\\converters\\tovarbackgroundconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|c:\\users\\pluhi\\onedrive\\desktop\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\wpfapp9\\wpfapp9\\converters\\imageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|solutionrelative:wpfapp9\\converters\\imageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|c:\\users\\pluhi\\onedrive\\desktop\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\wpfapp9\\wpfapp9\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|solutionrelative:wpfapp9\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|c:\\users\\pluhi\\onedrive\\desktop\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\wpfapp9\\wpfapp9\\wpfapp9.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DAF5A49F-AD5A-440C-B7E7-38F7E30E6F06}|WpfApp9\\WpfApp9.csproj|solutionrelative:wpfapp9\\wpfapp9.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddEditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\AddEditWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp9\\Views\\AddEditWindow.xaml",
+              "ToolTip": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\AddEditWindow.xaml",
+              "RelativeToolTip": "WpfApp9\\Views\\AddEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-01T17:10:32.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ImageConverter.cs",
+              "DocumentMoniker": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Converters\\ImageConverter.cs",
+              "RelativeDocumentMoniker": "WpfApp9\\Converters\\ImageConverter.cs",
+              "ToolTip": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Converters\\ImageConverter.cs",
+              "RelativeToolTip": "WpfApp9\\Converters\\ImageConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T16:36:07.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\AddEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp9\\Views\\AddEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\AddEditWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp9\\Views\\AddEditWindow.xaml.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAADwv2UAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T17:17:34.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TovarsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\TovarsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp9\\Views\\TovarsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\TovarsWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp9\\Views\\TovarsWindow.xaml.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAmwIgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T16:16:10.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TovarsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\TovarsWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp9\\Views\\TovarsWindow.xaml",
+              "ToolTip": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\TovarsWindow.xaml",
+              "RelativeToolTip": "WpfApp9\\Views\\TovarsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-01T16:19:06.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WpfApp9",
+              "DocumentMoniker": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\WpfApp9.csproj",
+              "RelativeDocumentMoniker": "WpfApp9\\WpfApp9.csproj",
+              "ToolTip": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\WpfApp9.csproj",
+              "RelativeToolTip": "WpfApp9\\WpfApp9.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-01T16:11:29.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TovarBackgroundConverter.cs",
+              "DocumentMoniker": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Converters\\TovarBackgroundConverter.cs",
+              "RelativeDocumentMoniker": "WpfApp9\\Converters\\TovarBackgroundConverter.cs",
+              "ToolTip": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Converters\\TovarBackgroundConverter.cs",
+              "RelativeToolTip": "WpfApp9\\Converters\\TovarBackgroundConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T16:38:51.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp9\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp9\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T16:10:59.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp9\\Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\pluhi\\OneDrive\\Desktop\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430 (4)\\WpfApp9\\WpfApp9\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "WpfApp9\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-01T16:07:39.038Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

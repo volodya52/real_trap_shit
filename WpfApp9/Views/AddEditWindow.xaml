@@ -1,0 +1,45 @@
+﻿<Window x:Class="WpfApp9.Views.AddEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp9.Views"
+        mc:Ignorable="d"
+        FontFamily="Times New Roman"
+        Title="Добавление/редактирование товаров" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0">
+            <TextBlock>Артикул</TextBlock>
+            <TextBox Text="{Binding Articul}"/>
+            <TextBlock>Наименование товара</TextBlock>
+            <ComboBox Name="NamesCB" DisplayMemberPath="Name"/>
+            <TextBlock>Цена</TextBlock>
+            <TextBox Text="{Binding Price}"/>
+            <TextBlock>Поставщик</TextBlock>
+            <ComboBox Name="SuppliersCB" DisplayMemberPath="Name"/>
+            <TextBlock>Производитель</TextBlock>
+            <ComboBox Name="CreatorsCB" DisplayMemberPath="Name"/>
+            <TextBlock>Категория</TextBlock>
+            <ComboBox Name="CategoryCB" DisplayMemberPath="Name"/>
+            <TextBlock>Скидка</TextBlock>
+            <TextBox Text="{Binding Discount}"/>
+            <TextBlock>Количество на складе</TextBlock>
+            <TextBox Text="{Binding CountInWarehouse}"/>
+        </StackPanel>
+
+        <StackPanel Grid.Column="1">
+            <TextBlock>Описание товара</TextBlock>
+            <TextBox Text="{Binding Discription}"/>
+            <TextBlock>Изображение</TextBlock>
+            <ComboBox Name="PhotoCB" DisplayMemberPath="Name"/>
+            <Button Margin="5" Content="Сохранить" Click="Button_Click"/>
+            <Button Margin="5" Content="Назад" Click="Button_Click_1"/>
+        </StackPanel>
+
+    </Grid>
+</Window>
